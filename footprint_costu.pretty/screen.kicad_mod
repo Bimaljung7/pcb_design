@@ -1,0 +1,227 @@
+(footprint "screen"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "96b532bf-6d89-4438-9dae-cefa3cec1916")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "screen"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "653f1f55-b8a9-4abf-b9e6-f5a6f07a9e85")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d17b18cb-9f34-456b-a9e3-00eddd1ec802")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "861be6c8-388e-4fe6-84dc-e7138a3b3154")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -15.24 -13.97)
+		(end 12.7 -13.97)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1502853f-1a21-4584-b57b-fcf0868e215e")
+	)
+	(fp_line
+		(start -15.24 13.97)
+		(end -15.24 -13.97)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "339dbc5c-b741-45ed-a18a-0450fea9085a")
+	)
+	(fp_line
+		(start 12.7 -13.97)
+		(end 12.7 13.97)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ed45c704-7b3a-4129-8dfa-baca041a5f8b")
+	)
+	(fp_line
+		(start 12.7 13.97)
+		(end -15.24 13.97)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ee312dbe-0299-4652-8ba6-b9930bd7c48d")
+	)
+	(fp_rect
+		(start -15.24 -13.97)
+		(end 12.7 13.97)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c012a838-4579-4ddd-9554-3be21d5854d8")
+	)
+	(fp_text user "sda"
+		(at -1 -10 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0fc8ec8a-be5a-4c5f-8601-0e00241a5920")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "vcc"
+		(at -3.5 -10 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1086b875-30da-449a-a853-dc9e648cd156")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "gnd"
+		(at -6.5 -10 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "417de157-a142-494b-a2e4-c2017c239967")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "scl"
+		(at 2 -10 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d64716e8-9f36-40f2-9d2f-d20d05bc88c9")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -5 -12)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "66a0f313-5b61-4a2a-b687-15ec14394779")
+	)
+	(pad "2" thru_hole circle
+		(at -2.5 -12)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3a3dc425-6979-4270-8dbf-19ed8dbd5122")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -12)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "99337ef2-a588-470c-bb07-649742e5129f")
+	)
+	(pad "4" thru_hole circle
+		(at 2.5 -12)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "85d3af47-f2d8-4827-b2bb-06859c96564d")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.SilkS")
+		(uuid "baa2b080-18d0-4196-a5d1-ed9e83e8ee11")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -15.24 -13.97) (xy 12.7 -13.97) (xy 12.7 13.97) (xy -15.24 13.97)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
